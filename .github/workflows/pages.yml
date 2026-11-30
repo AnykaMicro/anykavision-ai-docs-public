@@ -46,7 +46,7 @@ jobs:
           else
             cp docs/index.html _site/index.html
           fi
-          cp LICENSE _site/
+          cp LICENSE NOTICE _site/
           touch _site/.nojekyll
       # Raw HTML links, the language switcher and the README files Sphinx skips aren't covered by -W.
       - name: Check links
