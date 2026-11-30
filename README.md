@@ -33,7 +33,7 @@ python3 -m venv .venv
 .venv/bin/pip install --require-hashes -r requirements.txt
 .venv/bin/sphinx-build -W -c docs -D language=en docs/en _build/html/en
 .venv/bin/sphinx-build -W -c docs -D language=zh_CN docs/zh_CN _build/html/zh_CN
-cp docs/index.html LICENSE _build/html/
+cp docs/index.html LICENSE NOTICE _build/html/
 python3 tools/check_links.py . _build/html
 ```
 
@@ -55,7 +55,7 @@ The Anyka_Glasses companion app, the AK1090 firmware and the reference board's h
 
 ## Licence
 
-The documentation and first-party code in this repository are available under the [Apache License 2.0](LICENSE). Guangzhou Anyka Microelectronics Co., Ltd. retains copyright in the material it owns.
+The documentation and first-party code in this repository are available under the [Apache License 2.0](LICENSE). Guangzhou Anyka Microelectronics Co., Ltd. retains copyright in the material it owns. See [NOTICE](NOTICE) for attribution and release provenance.
 
 For the separately distributed SDK and release assets, see the [SDK licence and notices](https://github.com/AnykaMicro/sdk-km02g/blob/main/NOTICE) and any terms supplied with the individual assets.
 
@@ -96,7 +96,7 @@ python3 -m venv .venv
 .venv/bin/pip install --require-hashes -r requirements.txt
 .venv/bin/sphinx-build -W -c docs -D language=en docs/en _build/html/en
 .venv/bin/sphinx-build -W -c docs -D language=zh_CN docs/zh_CN _build/html/zh_CN
-cp docs/index.html LICENSE _build/html/
+cp docs/index.html LICENSE NOTICE _build/html/
 python3 tools/check_links.py . _build/html
 ```
 
@@ -118,6 +118,6 @@ Anyka_Glasses 配套 APP、AK1090 固件以及产品板硬件设计资料尚未�
 
 ## 许可证
 
-本仓库的文档及自有代码采用 [Apache License 2.0](LICENSE)。广州安凯微电子股份有限公司保留其拥有的材料的著作权。
+本仓库的文档及自有代码采用 [Apache License 2.0](LICENSE)。广州安凯微电子股份有限公司保留其拥有的材料的著作权。署名与版本来源见 [NOTICE](NOTICE)。
 
 单独分发的 SDK 及其发布附件适用 [SDK 许可证和声明](https://github.com/AnykaMicro/sdk-km02g/blob/main/NOTICE)以及各附件随附的条款。
