@@ -119,7 +119,7 @@ Environment variables tell the computer where to find these tools. After configu
 | Variable | Value (adjust to your installation path) |
 | -------- | ---------------------------------------- |
 | `FLUTTER_HOME` | `C:\flutter` |
-| `ANDROID_HOME` | `C:\Users\your-user-name\AppData\Local\Android\Sdk` |
+| `ANDROID_HOME` | `C:\Users\<your-Windows-username>\AppData\Local\Android\Sdk` |
 | `JAVA_HOME` | `C:\Program Files\Android\Android Studio\jbr` |
 
 4. Edit `Path` and add:
